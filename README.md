@@ -1,7 +1,10 @@
 # 9 Implementation of Encryption and Decryption- Code-block
+## Name:SATHISH S
+## Reg No: 212223063006
+
 ## IMPLEMENTATION OF ENCRYPTION AND DECRYPTION
 ## AIM:
-## To implement encryption and decryption using C program.
+To implement encryption and decryption using C program.
 
 ## EQUIPMENTS REQUIRED:
 
@@ -14,7 +17,11 @@ PC with Linux operating system
 6]	The encrypted form of the message is displayed.
 7]	The decrypted form is also displayed as final output. 8] Thus the output is obtained.
 ## Program
-#include<stdio.h> #include<stdlib.h> #include<math.h> #include<string.h>
+```tcl
+#include<stdio.h>
+ #include<stdlib.h>
+#include<math.h>
+#include<string.h>
 longintp,q,n,t,flag,e[100],d[100],temp[100],j,m[100],en[100],i; char msg[100];
 int prime(longint); void ce();
 long int cd(longint); void encrypt();
@@ -104,12 +111,13 @@ printf("%c",m[i]);
 }
 
 
-
+```
 
 
 
 
 SAMPLE OUTPUT:
+<img width="1641" height="873" alt="image" src="https://github.com/user-attachments/assets/320467bd-08ab-4a01-b446-a7c1893e9280" />
 
 RESULT:
 Thus the encryption and decryption is implemented and the output is obtained and verified successfully
